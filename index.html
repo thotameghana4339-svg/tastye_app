@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   <!-- title -->
+    <title>Tastye_😍</title>
+    <!-- favicons -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- boostrap_icons cdn -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- boostrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- aos animation  -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- external css -->
+     <link rel="stylesheet" href="style.css">
+
+</head>
+  <body>
+
+    <!-- navbar start -->
+<nav class="navbar navbar-expand-sm border-bottom border-2 border-success">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold fs-4" href="#">Tastye_😍</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <!-- navitems -->
+      <ul class="navbar-nav mx-auto text-center mb-2 mb-lg-0 fs-5">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./about.html">About</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="/shop.html">Shop</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="./contact.html">contact</a>
+         </li>
+         <!--<li class="nav-item">
+          <a class="nav-link" href="./gallary.html">Gallery</a>
+         </li>-->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            More
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="gallary.html">Gallery</a></li>
+            <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Our branches</a></li>
+          </ul>
+        </li>
+       
+      </ul>
+      <div class="d-flex" role="search">
+        <button  type="button" class="btn btn-outline-success btn-lg"  data-bs-toggle="modal" data-bs-target="#exampleModal" >Reservation</button>
+        <i class="bi bi-bag-heart d-block fs-3 ms-3 text-success p-1 rounded-3"></i>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- navbar end-->
+
+  <!-- carousel section -->
+  <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" ></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <!-- carousel item-1 start -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./asserts/home-slide-1.jpg" class="d-block carousel-img " alt="...">
+      <!-- carousel text -->
+      <div class="carousel-caption text-start top-0  d-md-block">
+        <h5 class="display-2 fw-bold text-capitalize">Visit Your <br> Online Shop</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+        <button class="btn btn-warning p-2 mb-2 fw-bold">Go To Shop</button>
+        <button class="btn btn-outline-warning p-2 mb-2 ms-3 fw-bold">open menu</button>
+      </div>
+    </div>
+     <!-- carousel item-2 start -->
+    <div class="carousel-item">
+      <img src="./asserts/home-slide-2.jpg" class="d-block  carousel-img " alt="...">
+    <div class="carousel-caption text-start top-0  d-md-block">
+        <h5 class="display-2 fw-bold text-capitalize">Visit Your <br> Online Shop</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+        <button class="btn btn-warning p-2 mb-2 fw-bold">Go To Shop</button>
+        <button class="btn btn-outline-warning p-2 mb-2 ms-3 fw-bold">open menu</button>
+      </div>
+    </div>
+     <!-- carousel item-3 start -->
+    <div class="carousel-item">
+      <img src="./asserts/home-slide-3.jpg" class="d-block carousel-img  " alt="...">
+   <div class="carousel-caption text-start top-0  d-md-block">
+        <h5 class="display-2 fw-bold text-capitalize">Welcome back <br> To Tastye_😍</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+        <button class="btn btn-warning p-2 mb-2 fw-bold">Go To Shop</button>
+        <button class="btn btn-outline-warning p-2 mb-2 ms-3 fw-bold">open menu</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- carousel section end -->
+
+
+<!-- About us section start -->
+ <div class="container p-3 my-3">
+  <div class="row gy-3">
+    <!-- col-1-image -->
+    <div class="col-sm-12 col-md-6 col-lg-6">
+      <img src="./asserts/drink.jpg" alt="" class="img-thumbnail aboutus-img">
+    </div>
+    <!-- col-2 content -->
+    <div class="col-sm-12 col-md-6 col-lg-6">
+       <h3 class="fs-6 fw-bold text-uppercase"><span class="abouts-line"></span> <span >About us</span></h3>
+       <p class="display-4 fw-bold">We invite you to <br> visit our restaurant</p>
+       <p class="text-secondary">Assumenda possimus eaque illo iste, autem. Porro eveniet, autem ipsam vitae amet repellat repudiandae tenetur, quod corrupti consectetur cum? Repudiandae dignissimos fugiat sit nam.
+Tempore aspernatur quae repudiandae dolorem, beatae dolorum, praesentium itaque et quam quaerat. Cumque, consequatur!</p>
+    <div>
+      <button class="btn btn-warning text-uppercase fs-6">read more</button>
+      <span class="ms-5">
+       <i class="bi bi-facebook"></i>
+      <i class="bi bi-instagram mx-1"></i>
+      <i class="bi bi-youtube mx-1"></i>
+      <i class="bi bi-twitter"></i>
+      </span>
+    </div>
+    </div>
+
+  </div>
+ </div>
+<!-- About us section end -->
+ <!--menu section start-->
+ 
+ <section class="menu container p-3 my-3">
+  <!--menu header-->
+  <div>
+    <div class="card-body text-center">
+      <h5 class="card-title">Elena Vasquez</h5>
+      <p class="card-text text-info">Head Pastry Chef</p>
+      <p class="card-text">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua consectetur adipiscing elit.
+      </p>
+    </div>
+  </div>
+
+  <!--menu navigation-->
+  <div class="menu-nav">
+    <ul class="nav nav-pills d-flex justify-content-center">
+      <li class="nav-item">
+        <a class="btn-btn-outline-sucess rounded-pill"  href="#">starters</a>
+      </li>
+      <li class="nav-item">
+        <a class="btn-btn-outline-sucess rounded-pill mx-1" href="#">Main course</a>
+      </li>
+      <li class="nav-item">
+        <a class="btn-btn-outline-sucess rounded-pill mx-1" href="#">Dessers</a>
+      </li>
+      <li class="nav-item">
+        <a class="btn-btn-outline-sucess rounded-pill mx-1" >Beverges</a>
+      </li>
+    </ul>
+
+  </div>
+  <!--menu items-->
+  <div class="menu-items p-3">
+    <div class="row gy-3 mb-2">
+      <!--col-1-->
+      <div class="col-sm-12 col-md-6 col-lg-6">
+        <!--card-->
+        <div class="card">
+          <img src="./asserts/starter-1.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <!--card title-->
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="card-title">Crispy Calamari Rings</h5>
+              <span><i class="bi-bi-star bg-warning p-1 rounded-cicle"></i> </span>
+            </div>
+            <!--card title-->
+            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore</p>
+            <p class="text-end fs-3 fw-bold text-danger">$18</p>
+          </div>
+      </div>
+</div>
+
+  
+      <!--col-2-->
+
+      <div class="col-sm-12 col-md-6 col-lg-6">
+        <div class="card">
+          <div class="position-relative">
+            <img src="./asserts/starter-1.webp" class="card-img-top" alt="...">
+            <span class="badge px-3 py-1text-danger bg-warning position-absolute top-0 start-50 translate">Premium</span>
+          </div>
+          <div class="card-body">
+            <!--card title-->
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="card-title">Crispy Calamari Rings</h5>
+              <span><i class="bi-bi-star bg-warning p-1 rounded-cicle"></i> </span>
+            </div>
+            <!--card title-->
+            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore</p>
+            <p class="text-end fs-3 fw-bold text-danger">$18</p>
+          </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+ </section>
+ <!--menu section end-->
+ 
+
+ <!-- Chefs start  -->
+ <section class="container p-3 my-3 chefs">
+  <!-- chefs header start -->
+  <div class="chefs-header text-center">
+    <h3 class="display-3 fw-bold ">Chefs</h3>
+    <p class="text-secondary">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates, similique?</p>
+  </div>
+   <!-- chefs header end -->
+
+  <div class="row">
+    <!-- chefs details start -->
+   <div class="chefs-details">
+    <div class="col-sm-12 col-md-6 col-lg-6">
+      <!--badge start-->
+      <span class="badge  rounded-pill py-4 px-4 my-2 text-bg-sucess shadow-lg fs-4"><i class="bi bi-award"></i>Executive Chef</span>
+      <h3 class="display-2">Eliot Johnson</h3>
+      <p class="text-uppercase"><span class="display-2">15+</span>Years of Excellence</p>
+      <p class=" fs-5 text-secondary my-2">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Mauris viverra veniam sit amet lacus cursus, vel blandit libero tempus. Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet non curabitur gravida.</p>
+      <!--card-->
+      <div class="shadow  border-0 border-success border-4 border-start p-3 rounded-4  fw-bold w-75 p-3 award-card"><i class="bi bi-trophy"></i>Culinary Excellence Award 2023</div>
+      <div class="shadow  border-0 border-success border-4 border-start p-3 rounded-4  fw-bold w-75 p-3 award-card"><i class="bi bi-star"></i>Michelin Featured Restaurant</div>
+    </div>
+    <!--badge end-->
+    <div class="col-sm-12 col-md-6 col-lg-6">
+      <div class="img-container">
+        <img src="./asserts/chef.webp" alt="" class="img-fluid rounded-3">
+      </div>
+    </div>
+   </div>
+  <!-- chefs details end -->
+  </div>
+     <!-- chefs  start -->
+   <div class="chefs-list">
+    <div class="row">
+      <!-- col-1 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <!-- card start -->
+        <div class="card shadow" >
+           <img src="./asserts/chef-1.webp" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Elena Vasquez</h5>
+            <p class="card-text text-info">Head Pastry Chef</p>
+            <p class="card-text">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua consectetur adipiscing elit.</p>
+          </div>
+        </div>
+      </div>
+      <!-- col-2 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card shadow" >
+           <img src="./asserts/chef-2.webp" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">David Thompson</h5>
+            <p class="card-text text-info">Sous Chef</p>
+            <p class="card-text"> Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+          </div>
+        </div>
+      </div>
+      <!-- col-3 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card shadow" >
+           <img src="./asserts/chef-3.webp" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Maria Santos</h5>
+            <p class="card-text text-info">Kitchen Manager</p>
+            <p class="card-text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla. </p>
+          </div>
+        </div>
+      </div>
+      <!-- col-4 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card shadow" >
+           <img src="./asserts/chef-4.webp" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Roberto Kim</h5>
+            <p class="card-text text-info">Wine Sommelier</p>
+            <p class="card-text"> Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+   </div>
+  <!-- chefs  end -->
+ </section>
+<!-- Chefs end -->
+
+
+<!-- Faq_section start -->
+ <div class="container p-3 my-3">
+  <!-- faq-header-section start -->
+    <div class="faq-header text-center">
+      <h1 class="text-success display-3 fw-bold ">FAQ ⭐</h1>
+      <p class="text-secondary fs-6">Still have a Question below is the solution for all Your Qa</p>
+    </div>
+    <!-- faq-header-section-end -->
+    <!-- faq-start -->
+<div class="accordion " id="accordionExample">
+  <!-- item-1 -->
+  <div class="accordion-item my-1 ">
+    <h2 class="accordion-header">
+      <button class="accordion-button fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        How do I Claim a Free Coupon?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p class="text-secondary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores soluta aspernatur dolores dignissimos excepturi. Aliquam minus aut, hic, ullam eaque mollitia aspernatur et voluptates nemo error facere recusandae minima temporibus quam accusantium molestiae veniam in odio dicta illo reiciendis voluptatum excepturi ipsa expedita! Tenetur minus impedit natus, error ad maxime.</p>
+      </div>
+    </div>
+  </div>
+  <!-- item-2 -->
+  <div class="accordion-item my-1">
+    <h2 class="accordion-header ">
+      <button class="accordion-button fw-bold fs-5 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+       How do I Make a regular Table Booking?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+<p class="text-secondary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores soluta aspernatur dolores dignissimos excepturi. Aliquam minus aut, hic, ullam eaque mollitia aspernatur et voluptates nemo error facere recusandae minima temporibus quam accusantium molestiae veniam in odio dicta illo reiciendis voluptatum excepturi ipsa expedita! Tenetur minus impedit natus, error ad maxime.</p>
+      </div>
+    </div>
+  </div>
+  <!-- item-3 -->
+  <div class="accordion-item my-1">
+    <h2 class="accordion-header">
+      <button class="accordion-button fw-bold fs-5 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+       How do I book a Bookable-Special?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <!-- item-4 -->
+     <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button fw-bold fs-5 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapseThree">
+       What happens if I don't reconfirm my booking?
+      </button>
+    </h2>
+    <div id="collapsefour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+                <p class="text-secondary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores soluta aspernatur dolores dignissimos excepturi. Aliquam minus aut, hic, ullam eaque mollitia aspernatur et voluptates nemo error facere recusandae minima temporibus quam accusantium molestiae veniam in odio dicta illo reiciendis voluptatum excepturi ipsa expedita! Tenetur minus impedit natus, error ad maxime.</p>
+
+      </div>
+    </div>
+  </div>
+  <!-- item-5 -->
+     <div class="accordion-item my-1">
+    <h2 class="accordion-header">
+      <button class="accordion-button fw-bold fs-5 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefive" aria-expanded="false" aria-controls="collapseThree">
+       How do I cancel a booking?
+      </button>
+    </h2>
+    <div id="collapsefive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+   <p class="text-secondary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores soluta aspernatur dolores dignissimos excepturi. Aliquam minus aut, hic, ullam eaque mollitia aspernatur et voluptates nemo error facere recusandae minima temporibus quam accusantium molestiae veniam in odio dicta illo reiciendis voluptatum excepturi ipsa expedita! Tenetur minus impedit natus, error ad maxime.</p>
+      </div>
+    </div>
+  </div>
+  <!-- item-6 -->
+     <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button fw-bold fs-5 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsesix" aria-expanded="false" aria-controls="collapseThree">
+       is it safe to eat  for children
+      </button>
+    </h2>
+    <div id="collapsesix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+                <p class="text-secondary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores soluta aspernatur dolores dignissimos excepturi. Aliquam minus aut, hic, ullam eaque mollitia aspernatur et voluptates nemo error facere recusandae minima temporibus quam accusantium molestiae veniam in odio dicta illo reiciendis voluptatum excepturi ipsa expedita! Tenetur minus impedit natus, error ad maxime.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- faq-end -->
+
+ </div>
+
+<!-- Faq_section end -->
+
+ <!--subscribe to newsletter start-->
+
+ <div class="container p-3 my-3">
+  <div class="subscribe text-center bg-secondary py-5 rounded-3 shadow-lg">
+    <p>Newsletter</p>
+    <h2 class="text-white display-3 fw-bold text-capitalize">Subscribe our newsletter</h2>
+    <p>Rolorem, beatae dolorum, praesentium itaque et quam quaerat.</p>
+    <div class="newsletter">
+      <input type="text" placeholder="enter your email here" class="form-control">
+      <button class="btn ms-2 btn-warning p-3 btn-lg fw-bold">Subscribe</button>
+    </div>
+  </div>
+ </div>
+
+
+
+
+<!-- footer start -->
+ <div class="container-fuild p-3 bg-dark text-white"  data-aos="zoom-out-up" data-aos-duration="1000">
+  <!-- brand-info section start -->
+  <div class="brand-info d-flex justify-content-between py-3">
+    <h3 class="fs-1 fw-bold" data-aos="fade-up">Tastye_😍</h3>
+    <!-- footer-icons -->
+    <div class="fs-3 footer-icons">
+      <i class="bi bi-facebook"></i>
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-youtube"></i>
+      <i class="bi bi-twitter"></i>
+    </div>
+  </div>
+   <!-- brand-info section end-->
+<!-- 2nd row -->
+  <div class="row gy-3 py-4">
+    <!-- aboutus col -->
+    <div class="col-sm-12 col-md-4 col-lg-4">
+      <h3 class="footer-header">About us</h3>
+      <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita repudiandae neque illum aspernatur fugiat maiores id magni, modi, quaerat vitae. Consectetur adipisicing elit.</p>
+      <a href="" class="text-capitalize text-decoration-none text-warning fs-6 fw-bold">read more</a>
+    </div>
+    <!-- aboutus col end -->
+    <!-- Contact info col  start-->
+    <div class="col-sm-12 col-md-4 col-lg-4">
+      <h3 class="footer-header">Contact info</h3>
+      <p class="fw-bold">Call :<span class="ms-3 text-secondary">+76 (094) 754 43 7I</span></p>
+      <p class="fw-bold">Write :<span class="ms-3 text-secondary">your.email.inbox@here.com</span></p>
+      <p class="fw-bold">Find us :<span class="ms-3 text-secondary">Canada, Toronto, Avenue 31B,</span></p>
+       <a href="" class="text-capitalize text-decoration-none text-warning fs-6 fw-bold">read more</a>
+    </div>
+      <!-- Contact info col  end-->
+    <!-- Gallery col  start-->
+    <div class="col-sm-12 col-md-4 col-lg-4">
+      <h3 class="footer-header">Gallery</h3>
+      <div class="row">
+        <div class=" col-3 col-sm-3 col-lg-3 col-md-3">
+          <img src="./asserts/drink.jpg" alt="" class="rounded-3  shadow" width="100%" height="70px">
+
+        </div>
+        <div class=" col-3 col-sm-3 col-lg-3 col-md-3">
+          <img src="./asserts/food.jpeg" alt="" class="rounded-3 shadow" width="100%" height="70px">
+        </div>
+        <div class=" col-3 col-sm-3 col-lg-3 col-md-3">
+          <img src="./asserts/biryani.jpeg" alt="" class="rounded-3 shadow" width="100%" height="70px">
+        </div>
+        <div class=" col-3 col-sm-3 col-lg-3 col-md-3">
+          <img src="./asserts/desert.jpeg" alt="" class="rounded-3 shadow" width="100%" height="70px">  
+        </div>
+      </div>
+
+       <a href="" class="text-capitalize text-decoration-none text-warning fs-6  mt-4  d-block fw-bold">see more</a>
+    </div>
+    <!-- Gallery col  end-->
+  </div>
+<!-- 3rd row -->
+ <div class="copywrights p-3">
+  <p class="fs-5">&copy; Tastye_😍 2024 . All rights reserved. Design by edu Team</p>
+ </div>
+
+ </div>
+<!-- footer end -->
+
+    <!-- model box  start-->
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog ">
+    <div class="modal-content">
+      <div class="modal-header">
+        <!-- title of the model box -->
+        <h1 class="modal-title fs-5 text-success " id="exampleModalLabel">Table Reservation</h1>
+        <!-- close button -->
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <!-- model body -->
+      <div class="modal-body">
+        <!-- form for reservation -->
+         <h3 class="text-center text-info">Reserve Your Table </h3>
+         <form action="" class="border p-3">
+          <!-- 1row start -->
+          <div class="row">
+            <div class="col-sm-4 col-md-4 col-lg-4">
+              <input type="text" class="form-control shadow p-2" placeholder="Name">
+            </div>
+            <div class="col-sm-4 col-md-4 col-lg-4">
+              <input type="email" class="form-control shadow p-2" placeholder="Email">
+            </div>
+            <div class="col-sm-4 col-md-4 col-lg-4">
+              <input type="tel" class="form-control shadow p-2" placeholder="Phone">
+            </div>
+          </div>
+
+          <!-- 2nd row -->
+          <div class="row my-2">
+            <div class="col-sm-4 col-md-4 col-lg-4">
+              <select class="form-select shadow" aria-label="Default select example">
+                <option selected>Person</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="4">Three</option>
+            </select>
+            </div>
+            <div class="col-sm-4 col-md-4 col-lg-4">
+              <input type="date" class="form-control shadow p-2" placeholder="date">
+            </div>
+            <div class="col-sm-4 col-md-4 col-lg-4">
+              <select class="form-select shadow" aria-label="Default select example">
+                <option selected>Time</option>
+                <option value="1">2Am</option>
+                <option value="2">3Am</option>
+                <option value="3">5Pm</option>
+                <option value="4">8Pm</option>
+            </select>
+            </div>
+          </div>
+          <!-- 3rd row -->
+          <div class="row">
+              <div class="col-sm-12 col-md-12 col-lg-12">
+                <textarea name="" id="" class="form-control shadow" placeholder="message" style="resize: none;" ></textarea>
+              </div>
+          </div>
+          <!-- reservation button -->
+           <button type="submit" class="btn btn-warning my-3 d-block mx-auto p-3">Book Table</button>
+         </form>
+        
+      </div>
+     
+    </div>
+  </div>
+</div>
+    <!-- model box  end-->
+
+    <!-- bootstrap js cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- aos -->
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- script files -->
+       <script src="script.js"></script>
+
+       <script>
+  AOS.init();
+</script>
+</body>
+</html>

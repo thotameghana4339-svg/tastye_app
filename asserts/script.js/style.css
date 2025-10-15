@@ -1,0 +1,40 @@
+
+
+.brand-info{
+    border-bottom: 2px solid gray;
+    margin-bottom: 3px;
+}
+
+
+
+.footer-icons{
+    transition: all .3s linear;
+}
+
+.footer-icons.bi:hover{
+    color: aqua;
+}
+/*news letter section*/
+.subscribe{
+    background-image: url(./assrts/);
+    object-fit: cover;
+    background-color: aqua;
+    background-blend-mode: multiply;
+    background-position: center center;
+    
+}
+.award-card{
+    transition: all .2s linear;
+}
+.award-card:hover{
+    transform: translateX(0px);
+}
+.img-container{
+    overflow: hidden;
+}
+.img-container img{
+    transition: transform 0 .5s ;
+}
+.img-container:hover img{
+    transform: scale(1,0);
+}
